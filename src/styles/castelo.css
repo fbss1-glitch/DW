@@ -1,0 +1,37 @@
+table {
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+}
+
+td.celula {
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    text-align: center;
+    font-weight: bold;
+    vertical-align: center;
+    height: 50px;
+    width: 50px;
+}
+
+.celula-personagem img {
+    width: 45px;
+    height: 45px;
+
+}
+
+td.personagem {
+    background-color: rgb(211, 211, 211);
+    cursor: pointer;
+}
+
+td.objetivo {
+    background-color: rgb(128, 0, 0);
+    color: white;
+}
+
+td.bloco {
+    background-color: black;
+    color: white;
+}

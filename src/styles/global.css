@@ -1,0 +1,504 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html,
+body {
+	width: 100%;
+	min-height: 100%;
+}
+
+body {
+	color: #fdf904;
+	font-size: 18px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	min-height: 100vh;
+	text-align: center;
+}
+
+.pagina-inicial {
+    background-image: url('/images/Foto_Página_Inicial.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.fundo-claro {
+	position: relative;
+	isolation: isolate;
+	width: 100%;
+	min-height: 100vh;
+	padding: 20px 0;
+	background-image: url('/images/Foto_Página_Inicial.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	color: #f0cd08;
+	font-size: 18px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	text-align: center;
+}
+
+.fundo-claro::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background: rgba(255, 255, 255, 0.2);
+	backdrop-filter: blur(3px);
+}
+
+/* ===  BOTÕES MEDIEVAIS - THE LAST HERO  === */
+
+.botoes-menu {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	margin-top: auto;
+	padding: 25px 0;
+}
+
+.pagina-inicial .botoes-menu .menu {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	width: 250px;
+	min-height: 62px;
+	padding: 12px 40px;
+	margin: 0 auto;
+
+	background: linear-gradient(180deg, #51452e 0%, #292014 25%, #17120b 70%, #080705 100%);
+
+	border: 3px solid #b89442;
+	border-radius: 4px;
+
+	color: #f5d77e;
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 20px;
+	font-weight: bold;
+	letter-spacing: 4px;
+
+	text-align: center;
+	text-decoration: none;
+	text-transform: uppercase;
+
+	box-shadow:
+		inset 0 2px 5px rgba(255, 230, 150, 0.2),
+		inset 0 -8px 12px rgba(0, 0, 0, 0.8),
+		0 0 0 2px #493717,
+		0 6px 15px rgba(0, 0, 0, 0.9);
+
+	text-shadow: 0 0 8px rgba(240, 190, 60, 0.5);
+	transition: all 0.3s ease;
+}
+
+.pagina-inicial .botoes-menu .menu::before {
+	content: '❖';
+	position: absolute;
+	left: 14px;
+	color: #d5ad50;
+}
+
+.pagina-inicial .botoes-menu .menu::after {
+	content: '❖';
+	position: absolute;
+	right: 14px;
+	color: #d5ad50;
+}
+
+.pagina-inicial .botoes-menu .menu:hover {
+	background: linear-gradient(180deg, #705526, #392a12, #100c05);
+
+	border-color: #ffe49a;
+	color: #fff2bd;
+
+	transform: scale(1.04);
+
+	box-shadow:
+		0 0 18px rgba(218, 173, 70, 0.6),
+		inset 0 0 12px rgba(255, 220, 120, 0.2),
+		0 6px 18px rgba(0, 0, 0, 0.9);
+}
+
+.pagina-inicial .botoes-menu .menu:visited {
+	color: #f5d77e;
+}
+
+/* ===  PÁGINA SOBRE  === */
+
+.grupo {
+	color: white;
+	text-align: center;
+}
+
+.subtitulo {
+	margin-top: -0px;
+	color: #f0cd08;
+}
+
+.sobre {
+	width: 90%;
+	max-width: 850px;
+	margin: 25px auto;
+	padding: 25px 30px;
+	background-color: rgba(20, 20, 20, 0.9);
+	border: 3px solid #f0cd08;
+	border-radius: 8px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+.sobre h2 {
+	margin-top: 0;
+	margin-bottom: 18px;
+
+	color: #f0cd08;
+
+	text-align: center;
+
+	font-size: 28px;
+
+	text-shadow: 2px 2px 0 #000;
+}
+
+.sobre p {
+	color: white;
+
+	font-size: 18px;
+
+	line-height: 1.7;
+
+	text-align: justify;
+}
+
+.destaque {
+	color: #f0cd08 !important;
+
+	font-size: 21px !important;
+
+	font-weight: bold;
+
+	text-align: center !important;
+}
+
+/* ===  COLABORADORES  === */
+
+.equipe ul {
+	margin: 0;
+	padding: 0;
+
+	list-style: none;
+
+	text-align: center;
+}
+
+.equipe li {
+	margin: 10px 0;
+
+	color: white;
+
+	font-size: 20px;
+}
+
+/* ===  BOTÃO VOLTAR - PÁGINA SOBRE  === */
+
+.fundo-claro > a.menu {
+	display: block;
+	width: fit-content;
+	min-width: 190px;
+	padding: 12px 25px;
+	margin: 35px auto;
+
+	background: linear-gradient(180deg, #51452e, #292014, #080705);
+
+	border: 2px solid #b89442;
+	border-radius: 4px;
+
+	color: #f5d77e;
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 17px;
+	font-weight: bold;
+	text-decoration: none;
+	text-align: center;
+
+	box-shadow:
+		inset 0 2px 5px rgba(255, 230, 150, 0.15),
+		0 4px 12px rgba(0, 0, 0, 0.8);
+
+	transition: 0.3s;
+}
+
+.fundo-claro > a.menu:hover {
+	background: linear-gradient(180deg, #705526, #392a12, #100c05);
+
+	border-color: #ffe49a;
+	color: #fff2bd;
+	transform: scale(1.04);
+}
+
+/* ===  IMAGENS  === */
+
+img.sobre {
+	max-width: 300px;
+	max-height: 300px;
+}
+
+/* ===  CELULAR  === */
+
+@media (max-width: 600px) {
+	.pagina-inicial .botoes-menu .menu {
+		width: 200px;
+		min-height: 52px;
+		font-size: 16px;
+	}
+
+	.sobre {
+		width: 95%;
+		padding: 20px 18px;
+	}
+
+	.sobre p {
+		font-size: 16px;
+	}
+
+	.sobre h2 {
+		font-size: 23px;
+	}
+}
+/* ===  PÁGINA SOBRE — ESTILO MEDIEVAL  === */
+
+/* Título principal */
+.fundo-claro .grupo {
+	font-family: Georgia, 'Times New Roman', serif;
+	font-weight: bold;
+	letter-spacing: 4px;
+	text-transform: uppercase;
+	color: #f0d477;
+
+	text-shadow:
+		0 2px 3px rgba(0, 0, 0, 0.9),
+		0 0 12px rgba(218, 173, 70, 0.35);
+}
+
+/* Título THE JOURNEY / A JORNADA */
+.fundo-claro h1.grupo {
+	font-size: clamp(36px, 6vw, 60px);
+	margin-top: 20px;
+	margin-bottom: 8px;
+
+	background: linear-gradient(
+		to bottom,
+		#fffbd0 0%,
+		#fff06a 25%,
+		#ffd52f 50%,
+		#e8b522 75%,
+		#b77b08 100%
+	);
+
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+
+	filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.9));
+}
+
+/* Subtítulo */
+.fundo-claro .subtitulo {
+	color: #c9a44a;
+	font-size: clamp(18px, 3vw, 28px);
+	letter-spacing: 3px;
+	margin-bottom: 35px;
+
+	text-shadow:
+		0 2px 3px rgba(0, 0, 0, 0.9),
+		0 0 8px rgba(201, 164, 74, 0.3);
+}
+
+/* ===  PAINÉIS DA HISTÓRIA  === */
+
+.fundo-claro .sobre {
+	position: relative;
+
+	width: min(850px, 90%);
+	margin: 25px auto;
+	padding: 30px 40px;
+
+	background: linear-gradient(135deg, rgba(35, 29, 19, 0.96), rgba(13, 11, 8, 0.98));
+
+	border: 2px solid #8f7135;
+	border-radius: 3px;
+
+	box-shadow:
+		0 0 0 1px rgba(201, 164, 74, 0.25),
+		inset 0 0 25px rgba(0, 0, 0, 0.8),
+		0 10px 25px rgba(0, 0, 0, 0.75);
+
+	text-align: left;
+}
+
+/* Cantos decorativos */
+.fundo-claro .sobre::before,
+.fundo-claro .sobre::after {
+	content: '◆';
+	position: absolute;
+
+	color: #c9a44a;
+	font-size: 13px;
+
+	text-shadow: 0 0 8px rgba(218, 173, 70, 0.5);
+}
+
+.fundo-claro .sobre::before {
+	top: 8px;
+	left: 10px;
+}
+
+.fundo-claro .sobre::after {
+	bottom: 8px;
+	right: 10px;
+}
+
+/* Títulos dos painéis */
+.fundo-claro .sobre h2 {
+	margin-bottom: 20px;
+
+	color: #e4c46a;
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 22px;
+	font-weight: bold;
+
+	letter-spacing: 2px;
+	text-transform: uppercase;
+
+	text-shadow:
+		0 2px 3px rgba(0, 0, 0, 0.9),
+		0 0 8px rgba(218, 173, 70, 0.3);
+
+	border-bottom: 1px solid #6f5629;
+	padding-bottom: 12px;
+}
+
+/* Textos */
+.fundo-claro .sobre p {
+	margin: 14px 0;
+
+	color: #d8d0bd;
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 17px;
+	line-height: 1.8;
+
+	text-align: justify;
+
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Frase de destaque */
+.fundo-claro .sobre p.destaque {
+	margin-top: 25px;
+
+	color: #f0d477;
+
+	font-size: 18px;
+	font-weight: bold;
+
+	font-style: italic;
+	text-align: center;
+
+	border-top: 1px solid #6f5629;
+	border-bottom: 1px solid #6f5629;
+
+	padding: 15px 10px;
+
+	text-shadow: 0 0 10px rgba(218, 173, 70, 0.35);
+}
+
+/* ===  COLABORADORES  === */
+
+.fundo-claro .equipe {
+	padding-bottom: 30px;
+}
+
+.fundo-claro .equipe ul {
+	list-style: none;
+
+	margin: 0;
+	padding: 0;
+
+	text-align: center;
+}
+
+.fundo-claro .equipe li {
+	position: relative;
+
+	margin: 0 auto;
+	padding: 13px 10px;
+
+	max-width: 500px;
+
+	color: #d8cba8;
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 17px;
+
+	border-bottom: 1px solid rgba(143, 113, 53, 0.45);
+
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+
+	transition: 0.3s;
+}
+
+/* Pequeno ornamento antes do nome */
+.fundo-claro .equipe li::before {
+	content: '✦';
+	display: inline-block;
+
+	margin-right: 10px;
+
+	color: #c9a44a;
+
+	font-size: 12px;
+
+	text-shadow: 0 0 7px rgba(218, 173, 70, 0.5);
+}
+
+/* Efeito ao passar o mouse */
+.fundo-claro .equipe li:hover {
+	color: #f0d477;
+
+	background: rgba(201, 164, 74, 0.06);
+
+	text-shadow: 0 0 8px rgba(218, 173, 70, 0.35);
+
+	transform: translateX(3px);
+}
+
+/* ===  RESPONSIVIDADE  === */
+
+@media (max-width: 600px) {
+	.fundo-claro .sobre {
+		width: 92%;
+		padding: 25px 22px;
+	}
+
+	.fundo-claro .sobre h2 {
+		font-size: 18px;
+		letter-spacing: 1px;
+	}
+
+	.fundo-claro .sobre p {
+		font-size: 16px;
+		line-height: 1.7;
+	}
+
+	.fundo-claro .equipe li {
+		font-size: 15px;
+	}
+}
