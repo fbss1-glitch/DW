@@ -193,7 +193,7 @@
 	type Direcao = 'up' | 'down' | 'left' | 'right';
 
 	type AcaoMenu = 'map' | 'inventory' | 'missions' | 'settings';
-
+/*parte aonde indica as propiedades de cada objeto ex: data: number*/
 	interface Coordenada {
 		linha: number;
 		coluna: number;
@@ -279,7 +279,7 @@
 		ouro: 0,
 		pocoes: 3,
 		xp: 0
-	};
+	};// e o quanto de cada coisa ele tem inicialmente
 
 	/* === INIMIGOS INICIAIS === */
 
@@ -316,23 +316,23 @@
 
 	let heroi: Heroi = { ...heroiInicial };
 	let localAtual: 'casa' | 'castelo' | null = null;
-	let bausTesouro: BauTesouro[] = [
+	let bausTesouro: BauTesouro[] = [//o heroi só pode estar em castelo casa ou null(caminho) 
 		{
 			linha: 5,
 			coluna: 3,
 			valor: 10
-		}
+		}// localizaçao do bau
 	];
-
+//cria lista de inimigos para que modificar os inimigos durante o jogo sem alterar a lista original
 	let inimigos: Inimigo[] = inimigosIniciais.map((inimigo) => ({
 		...inimigo
 	}));
 
 	let inimigoAtual: Inimigo | null = null;
-	let destinoPendente: Coordenada | null = null;
+	let destinoPendente: Coordenada | null = null;//começa sem destino
 
 	let jogoEncerrado = false;
-	let vitoriaFinal = false;
+	let vitoriaFinal = false;//sem vitoria = jogo nao acaba
 
 	let mensagem = '';
 
